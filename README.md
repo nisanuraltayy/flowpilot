@@ -86,13 +86,13 @@ gerçek signup → e-posta doğrulama → login → ES256 token → `POST /v1/or
 
 Bir çatışma olduğunda **üstteki kazanır**.
 
-3. **[docs/product/mvp-scope-v0.1.md](docs/product/mvp-scope-v0.1.md)** — **owner-approved teslim kapsamı** (PRD'nin geniş MVP tanımının üzerinde önceliklidir)
-4. **[docs/adr/](docs/adr/README.md)** — kabul edilmiş mimari kararlar
-5. **[docs/architecture/domain-boundaries.md](docs/architecture/domain-boundaries.md)** — modül sahipliği, invariant'lar, state machine'ler
-6. **[docs/architecture/dependency-rules.md](docs/architecture/dependency-rules.md)** — bağımlılık kuralları ve CI fitness function'ları
-7. **[docs/backlog/](docs/backlog/epics.yaml)** — epic ve story'ler
-8. **[docs/FlowPilot_Teknik_PRD_v0.2.md](docs/FlowPilot_Teknik_PRD_v0.2.md)** — araştırma, ürün vizyonu ve normatif mühendislik sözleşmesi
-9. **[docs/engineering/](docs/engineering/architecture.md)** — mimari, güvenlik, test, veritabanı ve git kuralları
+1. **[docs/product/mvp-scope-v0.1.md](docs/product/mvp-scope-v0.1.md)** — **owner-approved teslim kapsamı** (PRD'nin geniş MVP tanımının üzerinde önceliklidir)
+2. **[docs/adr/](docs/adr/README.md)** — kabul edilmiş mimari kararlar
+3. **[docs/architecture/domain-boundaries.md](docs/architecture/domain-boundaries.md)** — modül sahipliği, invariant'lar, state machine'ler
+4. **[docs/architecture/dependency-rules.md](docs/architecture/dependency-rules.md)** — bağımlılık kuralları ve CI fitness function'ları
+5. **[docs/backlog/](docs/backlog/epics.yaml)** — epic ve story'ler
+6. **[docs/FlowPilot_Teknik_PRD_v0.2.md](docs/FlowPilot_Teknik_PRD_v0.2.md)** — araştırma, ürün vizyonu ve normatif mühendislik sözleşmesi
+7. **[docs/engineering/](docs/engineering/architecture.md)** — mimari, güvenlik, test, veritabanı ve git kuralları
 
 PRD **değiştirilmez**. Teslim kapsamı için `mvp-scope-v0.1.md`, mühendislik kuralları için PRD §32–§48 geçerlidir.
 
